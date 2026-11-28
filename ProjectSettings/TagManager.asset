@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - CinemachineTarget
+  - DynamicObject
+  - AmmoCrate
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - "\u573A\u666F\u7269\u4F53"
+  - Water
+  - UI
+  - "\u5B50\u5F39"
+  - "\u73A9\u5BB6"
+  - PostProcessing
+  - Not in Reflection
+  - "\u654C\u4EBA"
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

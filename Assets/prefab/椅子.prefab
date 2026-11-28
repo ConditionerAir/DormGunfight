@@ -1,0 +1,158 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &2179886730598159458
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 113.93897
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 113.93897
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 113.94092
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 5.37
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.054
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -1.369
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.66765124
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.000000025203143
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7444743
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.000000028103152
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -263.772
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -7511558181221131132, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: caf9eee8dc725414c9169a44d15ca5d5, type: 2}
+    - target: {fileID: 919132149155446097, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      propertyPath: m_Name
+      value: "\u6905\u5B50 (5)"
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4541423910067579110}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7242948601645014586}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8178718972575022255}
+  m_SourcePrefab: {fileID: 100100000, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+--- !u!1 &1333605072749799731 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: deb2f0844ff11314d9bab43e019b9e07, type: 3}
+  m_PrefabInstance: {fileID: 2179886730598159458}
+  m_PrefabAsset: {fileID: 0}
+--- !u!54 &4541423910067579110
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333605072749799731}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!65 &7242948601645014586
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333605072749799731}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0057579475, y: 0.005589782, z: 0.004750947}
+  m_Center: {x: 0.00076991314, y: 0.002797059, z: -0.000004274808}
+--- !u!65 &8178718972575022255
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1333605072749799731}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.0020801502, y: 0.0039516576, z: 0.004750947}
+  m_Center: {x: -0.0014523582, y: 0.007651319, z: -0.0000042748047}
