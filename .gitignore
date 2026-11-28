@@ -46,3 +46,9 @@ crashlytics-build.properties
 # ==== 系统文件 ====
 Thumbs.db
 .DS_Store
+
+# ==== 不进版本库的大体积资源 ====
+/Assets/Model/buildings/海富楼.fbx
+/Assets/Model/buildings/海富楼.fbx.meta
+/Assets/Model/character/555 SDF.asset
+/Assets/Model/character/555 SDF.asset.meta
