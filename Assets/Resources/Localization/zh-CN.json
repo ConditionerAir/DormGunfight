@@ -1,0 +1,90 @@
+{
+    "entries": [
+        { "key": "menu.title", "value": "宿舍楼枪战" },
+        { "key": "menu.new_game", "value": "开始新游戏 (重置关卡进度)" },
+        { "key": "menu.continue", "value": "继续游戏 (游玩解锁的最新关卡)" },
+        { "key": "menu.level_select", "value": "选关界面" },
+        { "key": "menu.settings", "value": "设置" },
+        { "key": "menu.quit", "value": "退出游戏" },
+        { "key": "menu.language", "value": "Language Switch/语言切换" },
+
+        { "key": "text.block1_title", "value": "提示" },
+        { "key": "text.block1_content", "value": "1. 光标未隐藏时无法开枪，点击 P 键可以隐藏或显示鼠标光标\n2. 每一关的开场动画会介绍当前关卡的敌人信息" },
+
+        { "key": "text.block2_title", "value": "游玩守则" },
+        { "key": "text.block2_content", "value": "1. 键盘 1234 分别对应四种武器，鼠标左键开火 / 投掷\n2. Shift 疾跑，Ctrl 下蹲，空格跳跃，其中下蹲状态子弹散布最小\n3. 爆头伤害是原来伤害的 3.5 倍，手枪伤害 30，步枪伤害 15\n4. 任何发出声音的行为都会吸引敌人，声音越大吸引范围越大，你也可以通过听脚步声判断敌人位置\n5. O 键可以关闭 / 开启手电筒\n6. 进入游戏后你可以在设置界面里调整鼠标灵敏度，背景音乐音量大小，音效音量大小" },
+
+        { "key": "text.cutscene_control", "value": "鼠标左键：倒退剧情\n鼠标右键：加速剧情\n键盘上键：跳过剧情（不建议跳过剧情）空格键：暂停剧情" },
+
+        { "key": "settings.fullscreen", "value": "全屏" },
+        { "key": "settings.windowed", "value": "窗口" },
+        { "key": "settings.back", "value": "返回主菜单" },
+        { "key": "settings.master", "value": "总音量" },
+        { "key": "settings.bgm", "value": "背景雷雨声大小" },
+        { "key": "settings.sfx", "value": "音效大小" },
+        { "key": "settings.sensitivity", "value": "鼠标灵敏度" },
+        { "key": "settings.close", "value": "关闭" },
+
+        { "key": "btn.skip", "value": "跳过" },
+        { "key": "btn.reset_level", "value": "重置当前关卡进度" },
+        { "key": "btn.close_level_select", "value": "关闭选关界面" },
+        { "key": "btn.next_level", "value": "下一关" },
+        { "key": "btn.retry", "value": "再来一次" },
+        { "key": "btn.restart", "value": "重新挑战" },
+
+        { "key": "death.title", "value": "你已死亡。" },
+
+        { "key": "enemy.scarecrow", "value": "固定稻草人" },
+        { "key": "enemy.gunman", "value": "持枪人员" },
+        { "key": "enemy.gas", "value": "毒气蔓延" },
+        { "key": "enemy.rock", "value": "死亡摇滚乐" },
+
+        { "key": "victory.time_format", "value": "本关耗时：{0:F1} 秒" },
+
+        { "key": "hud.ammo_format", "value": "弹药：{0} / {1}" },
+        { "key": "hud.enemy_format", "value": "敌人：{0} / {1}" },
+        { "key": "hud.supply_prompt", "value": "获得 {0} x{1}" },
+
+        { "key": "story.level1.line1", "value": "（学校放假了,由于你没抢到车票,整栋宿舍楼仅剩你一人),好无聊啊去网上买个游戏玩玩好了。" },
+        { "key": "story.level1.line2", "value": "这个叫宿舍楼枪战的游戏不错竟然没有一条差评，居然还是送货上门买了！。" },
+        { "key": "story.level1.line3", "value": "您好快递到了。" },
+        { "key": "story.level1.line4", "value": "我去这么快就到了我才刚下单。" },
+        { "key": "story.level1.line5", "value": "感谢购买本公司产品下面由我进行使用说明。" },
+        { "key": "story.level1.line6", "value": "我去你怎么从地里面钻出来了！？。" },
+        { "key": "story.level1.line7", "value": "我开挂了，这不重要由我介绍游戏玩法。" },
+        { "key": "story.level1.line8", "value": "WASD移动，1234对应四种武器。" },
+        { "key": "story.level1.line9", "value": "空格跳跃,crtl下蹲,左键开火。" },
+        { "key": "story.level1.line10", "value": "在游戏里你需要使用武器在这栋宿舍楼里面消灭敌人。" },
+        { "key": "story.level1.line11", "value": "本关的敌人是三个不会动会发光的稻草人。" },
+        { "key": "story.level1.line12", "value": "就这样再见。" },
+        { "key": "story.level1.line13", "value": "搞什么鬼？！" },
+
+        { "key": "story.level2.line1", "value": "恭喜你通过第一关。" },
+        { "key": "story.level2.line2", "value": "你这也太简单了吧敌人都不会动。" },
+        { "key": "story.level2.line3", "value": "第一关只是新手教程。" },
+        { "key": "story.level2.line4", "value": "现在你将面对会移动的敌人。" },
+        { "key": "story.level2.line5", "value": "他们拥有极强的听觉系统和视觉系统。" },
+        { "key": "story.level2.line6", "value": "任何风吹草动都会引起他们的注意。" },
+        { "key": "story.level2.line7", "value": "你可以选择硬刚,也可以选择偷袭。" },
+        { "key": "story.level2.line8", "value": "祝你好运总共5名敌人。" },
+
+        { "key": "story.level3.line1", "value": "这售货机耍我呢我花了钱不给我货。" },
+        { "key": "story.level3.line2", "value": "看来只能采取暴力手段了。" },
+        { "key": "story.level3.line3", "value": "等等售货机怎么响了不会要爆炸了吧？" },
+        { "key": "story.level3.line4", "value": "我去怎么是你！？" },
+        { "key": "story.level3.line5", "value": "恭喜你闯过第二关。" },
+        { "key": "story.level3.line6", "value": "现在介绍第三关，你将面对会扔毒气弹的敌人。" },
+        { "key": "story.level3.line7", "value": "务必万分小心，我先告辞了。" },
+        { "key": "story.level3.line8", "value": "你在逗我吗？！" },
+
+        { "key": "story.level4.line1", "value": "前面怎么有一堆纸箱子？" },
+        { "key": "story.level4.line2", "value": "看我直接跳过去！" },
+        { "key": "story.level4.line3", "value": "跳的不错我的朋友。" },
+        { "key": "story.level4.line4", "value": "你非要每次都以这种独特的方式出场吗？" },
+        { "key": "story.level4.line5", "value": "现在由我介绍第四关的敌人。" },
+        { "key": "story.level4.line6", "value": "第四关你除了要面对前两关类型的敌人。" },
+        { "key": "story.level4.line7", "value": "还会遇到释放朋克音乐的敌人！" },
+        { "key": "story.level4.line8", "value": "当听到音乐声离他越远越好因为这会造成极高的伤害！" },
+        { "key": "story.level4.line9", "value": "就这样祝你好运。" }
+    ]
+}

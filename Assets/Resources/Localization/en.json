@@ -1,0 +1,90 @@
+{
+    "entries": [
+        { "key": "menu.title", "value": "Dorm Gunfight" },
+        { "key": "menu.new_game", "value": "New Game (Reset Progress)" },
+        { "key": "menu.continue", "value": "Continue (Latest Unlocked Level)" },
+        { "key": "menu.level_select", "value": "Level Select" },
+        { "key": "menu.settings", "value": "Settings" },
+        { "key": "menu.quit", "value": "Quit Game" },
+        { "key": "menu.language", "value": "Language Switch/语言切换" },
+
+        { "key": "text.block1_title", "value": "TIPS" },
+        { "key": "text.block1_content", "value": "1. Cannot fire when the cursor is visible. Press 'P' to hide/show the cursor.\n2. The opening cutscene of each level introduces the enemies of the current level." },
+
+        { "key": "text.block2_title", "value": "GAMEPLAY RULES" },
+        { "key": "text.block2_content", "value": "1. Keys 1-4 switch between four weapons. Left mouse button to fire/throw.\n2. Shift to sprint, Ctrl to crouch, Space to jump. Bullet spread is minimized while crouching.\n3. Headshot damage is 3.5x base damage. Pistol damage 30, Rifle damage 15.\n4. Any noise attracts enemies. Louder noises have a larger radius. You can also locate enemies by listening to their footsteps.\n5. Press 'O' to toggle the flashlight.\n6. After entering the game, you can adjust mouse sensitivity, BGM volume, and SFX volume in the settings menu." },
+
+        { "key": "text.cutscene_control", "value": "Left Mouse Button: Rewind Cutscene Right Mouse Button: Fast Forward Cutscene\nUp Arrow Key: Skip Cutscene(Skipping is not recommended)Spacebar:Pause Cutscene" },
+
+        { "key": "settings.fullscreen", "value": "Fullscreen" },
+        { "key": "settings.windowed", "value": "Windowed" },
+        { "key": "settings.back", "value": "Back to Main Menu" },
+        { "key": "settings.master", "value": "Master Volume" },
+        { "key": "settings.bgm", "value": "BGM Volume" },
+        { "key": "settings.sfx", "value": "SFX Volume" },
+        { "key": "settings.sensitivity", "value": "Mouse Sensitivity" },
+        { "key": "settings.close", "value": "Close" },
+
+        { "key": "btn.skip", "value": "Skip" },
+        { "key": "btn.reset_level", "value": "Reset Current Level Progress" },
+        { "key": "btn.close_level_select", "value": "Close Level Select" },
+        { "key": "btn.next_level", "value": "Next Level" },
+        { "key": "btn.retry", "value": "Try Again" },
+        { "key": "btn.restart", "value": "Restart" },
+
+        { "key": "death.title", "value": "You Died." },
+
+        { "key": "enemy.scarecrow", "value": "Fixed Scarecrow" },
+        { "key": "enemy.gunman", "value": "Armed Personnel" },
+        { "key": "enemy.gas", "value": "Toxic Gas Spread" },
+        { "key": "enemy.rock", "value": "Death Rock Music" },
+
+        { "key": "victory.time_format", "value": "Time: {0:F1} s" },
+
+        { "key": "hud.ammo_format", "value": "Ammo: {0} / {1}" },
+        { "key": "hud.enemy_format", "value": "Enemies: {0} / {1}" },
+        { "key": "hud.supply_prompt", "value": "Obtained {0} x{1}" },
+
+        { "key": "story.level1.line1", "value": "(School is on holiday, and since you didn't get a train ticket, you are the only one left in the dormitory), so bored, let's buy a game online to play." },
+        { "key": "story.level1.line2", "value": "This game called Dorm Gunfight looks good, no bad reviews at all, and it even offers door-to-door delivery, bought it!." },
+        { "key": "story.level1.line3", "value": "Hello, delivery is here." },
+        { "key": "story.level1.line4", "value": "Damn, that was so fast, I just placed the order." },
+        { "key": "story.level1.line5", "value": "Thank you for purchasing our product, now I will explain how to play." },
+        { "key": "story.level1.line6", "value": "WTF, how did you come out of the ground!?." },
+        { "key": "story.level1.line7", "value": "I used cheats, that's not important, let me introduce the gameplay." },
+        { "key": "story.level1.line8", "value": "WASD to move, 1-4 for four weapons." },
+        { "key": "story.level1.line9", "value": "Space to jump, Ctrl to crouch, left click to fire." },
+        { "key": "story.level1.line10", "value": "In the game, you need to use weapons to eliminate enemies in this dormitory building." },
+        { "key": "story.level1.line11", "value": "The enemies in this level are three glowing scarecrows that don't move." },
+        { "key": "story.level1.line12", "value": "That's it, bye." },
+        { "key": "story.level1.line13", "value": "What the hell?!" },
+
+        { "key": "story.level2.line1", "value": "Congratulations on passing the first level." },
+        { "key": "story.level2.line2", "value": "This was too easy, the enemies didn't even move." },
+        { "key": "story.level2.line3", "value": "The first level is just a tutorial." },
+        { "key": "story.level2.line4", "value": "Now you will face enemies that can move." },
+        { "key": "story.level2.line5", "value": "They have extremely strong hearing and visual systems." },
+        { "key": "story.level2.line6", "value": "Any slight movement or noise will attract their attention." },
+        { "key": "story.level2.line7", "value": "You can choose to fight them head-on, or choose to sneak attack." },
+        { "key": "story.level2.line8", "value": "Good luck, there are 5 enemies in total." },
+
+        { "key": "story.level3.line1", "value": "Is this vending machine messing with me? I paid but got no goods." },
+        { "key": "story.level3.line2", "value": "Looks like I have no choice but to take violent measures." },
+        { "key": "story.level3.line3", "value": "Wait, why is the vending machine making noise? Don't tell me it's going to explode?" },
+        { "key": "story.level3.line4", "value": "WTF, why is it you!?" },
+        { "key": "story.level3.line5", "value": "Congratulations on clearing the second level." },
+        { "key": "story.level3.line6", "value": "Now introducing the third level, you will face enemies that throw toxic gas grenades." },
+        { "key": "story.level3.line7", "value": "Be extremely careful, I'll take my leave now." },
+        { "key": "story.level3.line8", "value": "Are you kidding me?!!" },
+
+        { "key": "story.level4.line1", "value": "Why are there so many cardboard boxes ahead?" },
+        { "key": "story.level4.line2", "value": "Watch me just jump over them!" },
+        { "key": "story.level4.line3", "value": "Nice jump, my friend." },
+        { "key": "story.level4.line4", "value": "Do you have to make an entrance in this unique way every time?" },
+        { "key": "story.level4.line5", "value": "Now I will introduce the enemies of the fourth level." },
+        { "key": "story.level4.line6", "value": "In the fourth level, besides facing the types of enemies from the previous two levels." },
+        { "key": "story.level4.line7", "value": "You will also encounter enemies that play punk music!" },
+        { "key": "story.level4.line8", "value": "When you hear the music, the further away you are, the better, because it will cause extremely high damage!" },
+        { "key": "story.level4.line9", "value": "That's it, good luck." }
+    ]
+}
